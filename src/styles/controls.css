@@ -1,0 +1,160 @@
+.animation-controls {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+  margin-top: 2rem;
+  padding: 2rem;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  max-width: 500px;
+  width: 90%;
+}
+
+.control-group {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.control-group h3 {
+  color: white;
+  margin: 0;
+  font-size: 1.2rem;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.control-button {
+  padding: 1rem 2rem;
+  font-size: 1.2rem;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: bold;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  min-width: 150px;
+}
+
+.control-button.play {
+  background: linear-gradient(45deg, #4CAF50, #81C784);
+  color: white;
+}
+
+.control-button.stop {
+  background: linear-gradient(45deg, #F44336, #EF5350);
+  color: white;
+}
+
+.control-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+}
+
+.control-button:active {
+  transform: translateY(0);
+}
+
+.advanced-controls {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.control-button.random {
+  background: linear-gradient(45deg, #9B59B6, #8E44AD);
+  color: white;
+  padding: 0.8rem 1.5rem;
+  min-width: 120px;
+}
+
+.control-button.auto {
+  background: linear-gradient(45deg, #34495E, #2C3E50);
+  color: white;
+  padding: 0.8rem 1.5rem;
+  min-width: 140px;
+}
+
+.control-button.auto.active {
+  background: linear-gradient(45deg, #27AE60, #2ECC71);
+}
+
+.speed-buttons {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.speed-button {
+  padding: 0.8rem 1.5rem;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 1rem;
+  backdrop-filter: blur(5px);
+}
+
+.speed-button:hover {
+  background: rgba(255, 255, 255, 0.2);
+  border-color: rgba(255, 255, 255, 0.5);
+  transform: translateY(-1px);
+}
+
+.speed-button.active {
+  background: linear-gradient(45deg, #FF6B9D, #C44569);
+  border-color: #FF6B9D;
+  box-shadow: 0 4px 15px rgba(255, 107, 157, 0.3);
+}
+
+.instructions {
+  color: white;
+  text-align: center;
+  margin: 0;
+  font-size: 1rem;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  background: rgba(255, 255, 255, 0.1);
+  padding: 1rem;
+  border-radius: 15px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+  .animation-controls {
+    width: 95%;
+    padding: 1.5rem;
+    gap: 1.5rem;
+  }
+
+  .control-button {
+    padding: 0.8rem 1.5rem;
+    font-size: 1rem;
+    min-width: 120px;
+  }
+
+  .speed-buttons {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .speed-button {
+    width: 100%;
+    text-align: center;
+  }
+
+  .control-group h3 {
+    font-size: 1.1rem;
+  }
+
+  .instructions {
+    font-size: 0.9rem;
+  }
+}
